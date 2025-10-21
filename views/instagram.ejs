@@ -1,0 +1,35 @@
+<%- include("includes/head.ejs") %>
+<body>
+    <h2>This is a instagram page</h2>
+    <h3>
+        This page belongs to @ <%= data.name %>
+    </h3>
+    <h3>
+        Accounts that u follow:
+    </h3>
+    <button>  
+        Follow
+    </button>
+    <button>
+        Message
+    </button>
+    <p>
+        Followers : <%= data.followers %> &nbsp; &nbsp; Following : <%= data.following %>
+    </p>
+    <hr />
+    <% for(let post of data.posts){ %>
+        
+        <img src="<%= post.image  %>" alt="some image" />
+         <p>
+        Likes : <%= post.likes %> &nbsp; &nbsp; Comments : <%= post.Comments %>
+         </p>
+
+        <% }%>
+        <%- include("includes/footer.ejs")  %>
+    
+</body>
+<script src="/app.js"></script>
+</html>
+
+
+
